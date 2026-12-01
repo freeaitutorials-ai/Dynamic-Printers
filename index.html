@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dynamic Printers – Printing, Branding, Graphics & Digital Solutions</title>
+<meta name="description" content="Dynamic Printers offers typesetting, large-format printing, graphic design, branding, ICT support and online registration assistance.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap">
+<style>
+:root{--navy:#142B4A;--gold:#F2A900;--bg:#fff;--alt:#F3F5F8;--ink:#1b2430;--mute:#55627a;--line:#dfe4ec;--card:#fff;--hero-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1a2c;--alt:#122238;--ink:#e8edf5;--mute:#9fb0c8;--line:#26395a;--card:#162842}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1a2c;--alt:#122238;--ink:#e8edf5;--mute:#9fb0c8;--line:#26395a;--card:#162842}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+h1,h2,h3{font-family:Poppins,Inter,system-ui,sans-serif;line-height:1.2;margin:0 0 .5em;color:var(--ink)}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.alt{background:var(--alt)}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem)}
+.lead{color:var(--mute);max-width:60ch;margin-bottom:32px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.15rem Poppins,sans-serif;text-decoration:none;color:#fff}
+.logo b{color:var(--gold)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-size:.92rem;color:#dbe4f2}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 .95rem Inter,sans-serif;padding:12px 22px;border-radius:8px;text-decoration:none;background:var(--gold);color:#142B4A}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#menu{display:none;background:none;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:6px 12px;font:600 .9rem Inter}
+.hero{background:var(--navy);color:#fff;padding:88px 0 80px;position:relative;overflow:hidden}
+.hero h1{color:#fff;font-size:clamp(2rem,5.5vw,3.5rem);max-width:17ch}
+.hero p{color:#c9d5e8;max-width:56ch;font-size:1.1rem}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .bar{position:absolute;right:-40px;top:0;bottom:0;width:260px;display:flex;opacity:.9}
+.hero .bar i{flex:1}
+.hero .bar i:nth-child(1){background:#00bcd4}.hero .bar i:nth-child(2){background:#e91e8c}.hero .bar i:nth-child(3){background:var(--gold)}.hero .bar i:nth-child(4){background:#0d1a2c}
+.hero .wrap{position:relative}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{font-size:1.05rem}
+.card p{margin:0;color:var(--mute);font-size:.95rem}
+.card .tag{display:inline-block;width:34px;height:4px;background:var(--gold);margin-bottom:14px;border-radius:2px}
+.steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-left:3px solid var(--gold);padding-left:14px}
+.steps li::before{content:counter(s);font:700 1.4rem Poppins;color:var(--gold);display:block}
+.steps span{color:var(--mute);font-size:.9rem}
+.work{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.work div{aspect-ratio:4/3;border-radius:10px;display:flex;align-items:flex-end;padding:14px;font:600 .95rem Poppins;color:#fff;background:linear-gradient(135deg,var(--navy),#27518a)}
+.work div:nth-child(2n){background:linear-gradient(135deg,#7a5600,var(--gold));color:#142B4A}
+.work div:nth-child(3n){background:linear-gradient(135deg,#0d1a2c,#3a4f73)}
+.note{background:var(--card);border-left:4px solid var(--gold);padding:14px 18px;border-radius:6px;font-size:.92rem;color:var(--mute);margin-top:24px}
+.two{display:grid;gap:40px;grid-template-columns:1fr 1fr}
+form{display:grid;gap:14px}
+label{font-weight:500;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:100%}
+.row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+#out{font-size:.92rem;color:var(--mute);min-height:1.4em}
+details{border:1px solid var(--line);border-radius:8px;padding:14px 18px;background:var(--card);margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--mute);font-size:.94rem}
+footer{background:var(--navy);color:#c9d5e8;padding:40px 0 28px;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:#fff;margin-right:16px}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25D366;color:#062b12;font-weight:600;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:30}
+@media(max-width:760px){
+#menu{display:block}
+nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:16px 20px 22px;gap:14px}
+nav.open{display:flex}
+.two,.row{grid-template-columns:1fr}
+.hero .bar{opacity:.25}
+section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--accent:#B57A00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#F2A900}}
+:root[data-theme="dark"]{--accent:#F2A900}
+.ac{color:var(--accent)}
+header{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+.logo{color:var(--ink);display:flex;align-items:center;gap:8px}
+.logo b{color:var(--accent)}
+.logo svg{width:28px;height:28px;stroke:var(--accent);fill:none;stroke-width:1.8}
+nav a{color:var(--mute)}
+nav a:hover{color:var(--ink)}
+nav a.btn:hover{color:#fff}
+#menu{border-color:var(--line);color:var(--ink)}
+.btn.dark{background:var(--navy);color:#fff;border:1px solid var(--line)}
+.hero{background:var(--bg);color:var(--ink);padding:72px 0 88px;overflow:visible}
+.hero h1{color:var(--ink);font-size:clamp(2.2rem,5.2vw,3.8rem);max-width:none;letter-spacing:-.02em}
+.hero p{color:var(--mute);max-width:46ch;font-size:1.1rem}
+.hero .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.pill{display:inline-block;font:500 .82rem Inter,sans-serif;color:var(--accent);background:color-mix(in srgb,var(--gold) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--gold) 40%,var(--bg));border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;font-size:.9rem;font-weight:500}
+.trust span{display:flex;gap:8px;align-items:center}
+.trust svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:2}
+.hv{border-radius:16px;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 1px var(--line),0 0 44px rgba(242,169,0,.28),0 0 70px rgba(233,30,140,.16)}
+.hv svg{display:block;width:100%;height:100%}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr;gap:36px}.hv{max-width:440px}nav{background:var(--bg);border-bottom:1px solid var(--line)}.hero{padding:44px 0 56px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-3M7 14h10v7H7z"/></svg><span>Dynamic <b>Printers</b></span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav">
+<a href="#services">Services</a><a href="#work">Portfolio</a><a href="#registration">Online registration</a><a href="#about">About</a><a href="#team">Team</a><a href="#track">Track order</a><a href="#contact">Contact</a>
+<a class="btn dark" href="#quote">Request a quote</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+
+<div class="wrap">
+<div class="hgrid"><div>
+<span class="pill">Printing, branding and ICT services</span>
+<h1>Your trusted partner for printing, branding<br><span class="ac">and digital solutions.</span></h1>
+<p>From business cards and banners to branded T-shirts, computer maintenance and online registration help, Dynamic Printers handles it in one place.</p>
+<div class="acts"><a class="btn dark" href="#services">Explore our services</a><a class="btn ghost" href="#quote">Request a quote</a></div>
+<div class="trust"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Quality checked on every job</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Clear delivery dates</span></div>
+</div>
+<div class="hv"><svg viewBox="0 0 400 400" role="img" aria-label="Illustration of a printer producing a colourful print"><defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#00bcd4"/><stop offset=".35" stop-color="#e91e8c"/><stop offset=".7" stop-color="#F2A900"/><stop offset="1" stop-color="#6a3de8"/></linearGradient><linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2738"/><stop offset="1" stop-color="#0b1422"/></linearGradient></defs><rect width="400" height="400" fill="url(#pb)"/><rect x="40" y="70" width="320" height="190" rx="14" fill="#2b3648" stroke="#44546e"/><rect x="60" y="90" width="230" height="110" rx="8" fill="#0f1826"/><rect x="70" y="138" width="210" height="14" rx="4" fill="#56647d"/><rect x="305" y="95" width="40" height="60" rx="6" fill="#1d6f8a"/><circle cx="325" cy="182" r="7" fill="#e5484d"/><rect x="50" y="222" width="300" height="12" rx="6" fill="#1a2332"/><rect x="85" y="234" width="230" height="130" rx="4" fill="url(#pg)"/><rect x="85" y="234" width="230" height="10" fill="#000" opacity=".25"/></svg></div></div>
+</div>
+</div>
+
+<section id="services">
+<div class="wrap">
+<h2 style="text-align:center">Our <span class="ac">services</span></h2>
+<p class="lead" style="margin-inline:auto;text-align:center">Seven service areas, one team. Tell us what you need and we’ll send a quotation.</p>
+<div class="grid">
+<div class="card"><span class="tag"></span><h3>Document services</h3><p>Typesetting, photocopying and document printing.</p></div>
+<div class="card"><span class="tag"></span><h3>Large format printing</h3><p>Banners, posters, flex and other large-format jobs.</p></div>
+<div class="card"><span class="tag"></span><h3>Graphic design</h3><p>Logos, flyers, brochures and business cards.</p></div>
+<div class="card"><span class="tag"></span><h3>Branding</h3><p>T-shirts, face caps and corporate merchandise.</p></div>
+<div class="card"><span class="tag"></span><h3>Corporate printing</h3><p>Jotters, calendars and souvenirs for your business or event.</p></div>
+<div class="card"><span class="tag"></span><h3>ICT services</h3><p>Phone software maintenance and desktop computer maintenance.</p></div>
+<div class="card"><span class="tag"></span><h3>Online registration</h3><p>Help with recruitment application forms and documents.</p></div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="process">
+<div class="wrap">
+<h2>How an order works</h2>
+<p class="lead">Every request gets a reference number so you can follow it from quote to collection.</p>
+<ol class="steps">
+<li>Send your request<br><span>Describe the job and attach your file.</span></li>
+<li>Get a quotation<br><span>We review it and send a price.</span></li>
+<li>Approve<br><span>Accept the quote and we start.</span></li>
+<li>Production<br><span>Our team designs, prints or repairs.</span></li>
+<li>Collect or delivery<br><span>We tell you when it’s ready.</span></li>
+</ol>
+</div>
+</section>
+
+<section id="work">
+<div class="wrap">
+<h2>Portfolio</h2>
+<p class="lead">Sample categories. Replace these tiles with photos of your real completed jobs.</p>
+<div class="work">
+<div>Business cards</div><div>Flyers and posters</div><div>Banners and flex</div><div>T-shirt branding</div><div>Face cap branding</div><div>Calendars and jotters</div><div>Souvenirs</div><div>Graphic design</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="registration">
+<div class="wrap">
+<h2>Online registration assistance</h2>
+<p class="lead">We help applicants prepare documents and complete online forms for recruitment into these services.</p>
+<div class="grid">
+<div class="card"><h3>Nigerian Army</h3><p>Recruitment guidance and document preparation.</p></div>
+<div class="card"><h3>Nigerian Navy</h3><p>Recruitment guidance and document preparation.</p></div>
+<div class="card"><h3>Nigerian Air Force</h3><p>Recruitment guidance and document preparation.</p></div>
+<div class="card"><h3>Nigeria Police</h3><p>Recruitment guidance and document preparation.</p></div>
+<div class="card"><h3>Immigration Service</h3><p>Recruitment guidance and document preparation.</p></div>
+<div class="card"><h3>NSCDC</h3><p>Recruitment guidance and document preparation.</p></div>
+</div>
+<div class="note"><strong>Please note:</strong> Dynamic Printers is an independent business and is not affiliated with any government agency or the armed forces. We assist with preparation only. Applications are submitted through each agency’s official portal, and we never need your passwords, PINs or OTPs. Always confirm opening and closing dates on the official recruitment website.</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<h2>About Dynamic Printers</h2>
+<div class="two">
+<p>We are a five-person team offering printing, branding, graphic design, ICT support and registration assistance. Our goal is simple: good quality, clear pricing and jobs delivered when we say they will be.</p>
+<div class="grid" style="grid-template-columns:1fr 1fr">
+<div class="card"><h3>Quality</h3><p>Checked before handover.</p></div>
+<div class="card"><h3>On time</h3><p>Deadlines agreed up front.</p></div>
+<div class="card"><h3>One place</h3><p>Print, design and tech together.</p></div>
+<div class="card"><h3>Clear updates</h3><p>Track your order by reference.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="team" style="border-top:1px solid var(--line)">
+<div class="wrap">
+<h2>Meet the team</h2>
+<p class="lead">Five people covering design, production, ICT and customer service. Replace the roles below with your staff names and photos.</p>
+<div class="grid">
+<div class="card"><span class="tag"></span><h3>Owner / Manager</h3><p>Oversees orders, quality and customers.</p></div>
+<div class="card"><span class="tag"></span><h3>Graphic designer</h3><p>Logos, flyers, cards and artwork.</p></div>
+<div class="card"><span class="tag"></span><h3>Printing operator</h3><p>Printing, large format and branding jobs.</p></div>
+<div class="card"><span class="tag"></span><h3>ICT and registration officer</h3><p>Computer, phone and application support.</p></div>
+<div class="card"><span class="tag"></span><h3>Front desk</h3><p>Enquiries, quotations and collections.</p></div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="quote">
+<div class="wrap two">
+<div>
+<h2>Request a quote</h2>
+<p class="lead">Fill in the details and your request opens in WhatsApp, ready to send to us. You can also share files there.</p>
+</div>
+<form id="qf">
+<div class="row">
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+</div>
+<div class="row">
+<label>Service<select name="service"><option>Document services</option><option>Large format printing</option><option>Graphic design</option><option>Branding (T-shirts, caps)</option><option>Corporate printing</option><option>ICT services</option><option>Online registration</option></select></label>
+<label>Quantity<input name="qty" placeholder="e.g. 100 copies"></label>
+</div>
+<div class="row">
+<label>Size or specification<input name="size" placeholder="e.g. A3, 2m x 1m banner"></label>
+<label>Preferred deadline<input name="date" type="date"></label>
+</div>
+<label>Job details<textarea name="desc" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send request on WhatsApp</button>
+<div id="out" role="status"></div>
+</form>
+</div>
+</section>
+
+<section id="track">
+<div class="wrap two">
+<div>
+<h2>Track my order</h2>
+<p class="lead">Enter the reference number we gave you to see your order status.</p>
+</div>
+<div>
+<form id="tf">
+<label>Order reference<input id="ref" placeholder="e.g. DP-0001" required></label>
+<button class="btn" type="submit">Check status</button>
+<div id="tout" role="status" class="note" style="margin:0">Live tracking will connect once the order system is added. Until then, message us on WhatsApp with your reference.</div>
+</form>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<h2>Common questions</h2>
+<details><summary>How long does a job take?</summary><p>It depends on the job and quantity. We confirm turnaround in your quotation.</p></details>
+<details><summary>Can I send my own design?</summary><p>Yes. Send your artwork with the quote request, or our designers can create it for you.</p></details>
+<details><summary>Do you deliver?</summary><p>You can collect from us, or ask about delivery when you request a quote.</p></details>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<h2>Contact us</h2>
+<div class="grid">
+<div class="card"><h3>Address</h3><p id="c-addr">No 1 Boki Boys Road, Okundi, Boki L.G.A., Cross River State<br><a href="https://www.google.com/maps/search/?api=1&query=Boki+Boys+Road+Okundi+Cross+River+State" target="_blank" rel="noopener">View on Google Maps</a></p></div>
+<div class="card"><h3>Phone and WhatsApp</h3><p id="c-tel"><a href="tel:+2348103920069">0810 392 0069</a></p></div>
+<div class="card"><h3>Email</h3><p id="c-mail"><a href="mailto:freeaitutorials@gmail.com">freeaitutorials@gmail.com</a></p></div>
+<div class="card"><h3>Opening hours</h3><p id="c-hrs">Daily, 7:00 am to 6:30 pm</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div><strong style="color:#fff;font-family:Poppins,sans-serif">Dynamic Printers</strong><br>Printing • Branding • Graphics • ICT • Registration</div>
+<div><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#quote">Quote</a><a href="#contact">Contact</a></div>
+<div style="width:100%">© 2026 Dynamic Printers. All rights reserved.</div>
+</div>
+</footer>
+
+<a class="wa" id="wa" href="#quote">WhatsApp us</a>
+
+<script>
+// Set your WhatsApp number in international format, digits only (e.g. 2348012345678)
+var WA_NUMBER = "2348103920069";
+var wa = document.getElementById("wa");
+if (WA_NUMBER) wa.href = "https://wa.me/" + WA_NUMBER;
+var menu = document.getElementById("menu"), nav = document.getElementById("nav");
+menu.addEventListener("click", function(){
+  var o = nav.classList.toggle("open");
+  menu.setAttribute("aria-expanded", o);
+});
+nav.addEventListener("click", function(e){ if (e.target.tagName === "A") nav.classList.remove("open"); });
+document.getElementById("qf").addEventListener("submit", function(e){
+  e.preventDefault();
+  var f = e.target, out = document.getElementById("out");
+  var msg = "Quote request\nName: " + f.name.value + "\nPhone: " + f.phone.value + "\nService: " + f.service.value +
+    "\nQuantity: " + f.qty.value + "\nSize: " + f.size.value + "\nDeadline: " + f.date.value + "\nDetails: " + f.desc.value;
+  if (!WA_NUMBER) { out.textContent = "WhatsApp number not set yet. The site owner needs to add it in the page settings."; return; }
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  out.textContent = "Opening WhatsApp. Attach your files in the chat if you have any.";
+});
+document.getElementById("tf").addEventListener("submit", function(e){
+  e.preventDefault();
+  document.getElementById("tout").textContent = "Reference " + document.getElementById("ref").value + ": online tracking isn’t live yet. Please message us on WhatsApp and we’ll update you.";
+});
+</script>
+</body>
+</html>
