@@ -100,6 +100,11 @@ nav a.btn:hover{color:#fff}
 .hv{border-radius:16px;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 1px var(--line),0 0 44px rgba(242,169,0,.28),0 0 70px rgba(233,30,140,.16)}
 .hv svg{display:block;width:100%;height:100%}
 @media(max-width:760px){.hgrid{grid-template-columns:1fr;gap:36px}.hv{max-width:440px}nav{background:var(--bg);border-bottom:1px solid var(--line)}.hero{padding:44px 0 56px}}
+.tm img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:10px;display:block;margin-bottom:16px}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:14px;margin-bottom:14px}
+.feat figure{margin:0;position:relative;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--navy)}
+.feat img{width:100%;height:100%;object-fit:cover;display:block}
+.feat figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font:600 .88rem Poppins,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(10,20,36,.85))}
 </style>
 </head>
 <body>
@@ -119,7 +124,7 @@ nav a.btn:hover{color:#fff}
 
 <div class="wrap">
 <div class="hgrid"><div>
-<span class="pill">Printing, branding and ICT services</span>
+<span class="pill">Fast, reliable and affordable</span>
 <h1>Your trusted partner for printing, branding<br><span class="ac">and digital solutions.</span></h1>
 <p>From business cards and banners to branded T-shirts, computer maintenance and online registration help, Dynamic Printers handles it in one place.</p>
 <div class="acts"><a class="btn dark" href="#services">Explore our services</a><a class="btn ghost" href="#quote">Request a quote</a></div>
@@ -134,9 +139,9 @@ nav a.btn:hover{color:#fff}
 <h2 style="text-align:center">Our <span class="ac">services</span></h2>
 <p class="lead" style="margin-inline:auto;text-align:center">Seven service areas, one team. Tell us what you need and we’ll send a quotation.</p>
 <div class="grid">
-<div class="card"><span class="tag"></span><h3>Document services</h3><p>Typesetting, photocopying and document printing.</p></div>
+<div class="card"><span class="tag"></span><h3>Document services</h3><p>Typesetting, word processing, typing, scanning, photocopying, lamination and binding.</p></div>
 <div class="card"><span class="tag"></span><h3>Large format printing</h3><p>Banners, posters, flex and other large-format jobs.</p></div>
-<div class="card"><span class="tag"></span><h3>Graphic design</h3><p>Logos, flyers, brochures and business cards.</p></div>
+<div class="card"><span class="tag"></span><h3>Graphic design</h3><p>Logos, flyers, brochures, business and wedding cards, stickers, ID cards and social media graphics.</p></div>
 <div class="card"><span class="tag"></span><h3>Branding</h3><p>T-shirts, face caps and corporate merchandise.</p></div>
 <div class="card"><span class="tag"></span><h3>Corporate printing</h3><p>Jotters, calendars and souvenirs for your business or event.</p></div>
 <div class="card"><span class="tag"></span><h3>ICT services</h3><p>Phone software maintenance and desktop computer maintenance.</p></div>
@@ -162,7 +167,8 @@ nav a.btn:hover{color:#fff}
 <section id="work">
 <div class="wrap">
 <h2>Portfolio</h2>
-<p class="lead">Sample categories. Replace these tiles with photos of your real completed jobs.</p>
+<p class="lead">A look at our work, from shop signage to custom artwork posters.</p>
+<div class="feat"><figure><img src="images/signboard.jpg" alt="Dynamic Printers services signboard" loading="lazy"><figcaption>Services signboard design</figcaption></figure><figure><img src="images/poster.jpg" alt="Custom poster artwork" loading="lazy"><figcaption>Custom poster artwork</figcaption></figure></div>
 <div class="work">
 <div>Business cards</div><div>Flyers and posters</div><div>Banners and flex</div><div>T-shirt branding</div><div>Face cap branding</div><div>Calendars and jotters</div><div>Souvenirs</div><div>Graphic design</div>
 </div>
@@ -203,13 +209,11 @@ nav a.btn:hover{color:#fff}
 <section id="team" style="border-top:1px solid var(--line)">
 <div class="wrap">
 <h2>Meet the team</h2>
-<p class="lead">Five people covering design, production, ICT and customer service. Replace the roles below with your staff names and photos.</p>
+<p class="lead">A small, dedicated team covering design, printing, web and app development, and customer service.</p>
 <div class="grid">
-<div class="card"><span class="tag"></span><h3>Owner / Manager</h3><p>Oversees orders, quality and customers.</p></div>
-<div class="card"><span class="tag"></span><h3>Graphic designer</h3><p>Logos, flyers, cards and artwork.</p></div>
-<div class="card"><span class="tag"></span><h3>Printing operator</h3><p>Printing, large format and branding jobs.</p></div>
-<div class="card"><span class="tag"></span><h3>ICT and registration officer</h3><p>Computer, phone and application support.</p></div>
-<div class="card"><span class="tag"></span><h3>Front desk</h3><p>Enquiries, quotations and collections.</p></div>
+<div class="card tm"><img src="images/bkt.jpg" alt="Benkletus, Head of Business" loading="lazy"><h3>Benkletus (BKT)</h3><p><strong>Head of Business.</strong> Leads Dynamic Printers and makes sure every job meets our standard.</p></div>
+<div class="card tm"><img src="images/israel.jpg" alt="Israel Sunday, Customer Relations Officer" loading="lazy"><h3>Israel Sunday</h3><p><strong>Customer Relations Officer.</strong> Your first point of contact for enquiries, quotes and collections.</p></div>
+<div class="card tm"><img src="images/dev.jpg" alt="Our web and app developer" loading="lazy"><h3>Web and app developer</h3><p>Builds websites and apps of all kinds for businesses and organisations.</p></div>
 </div>
 </div>
 </section>
