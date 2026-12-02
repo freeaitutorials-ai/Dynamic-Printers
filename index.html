@@ -105,6 +105,20 @@ nav a.btn:hover{color:#fff}
 .feat figure{margin:0;position:relative;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--navy)}
 .feat img{width:100%;height:100%;object-fit:cover;display:block}
 .feat figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font:600 .88rem Poppins,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(10,20,36,.85))}
+.hv{position:relative}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 20px;color:#fff;background:linear-gradient(transparent,rgba(10,20,36,.88));display:flex;flex-direction:column}
+.cap strong{font:600 1.15rem Poppins,sans-serif}
+.cap span{font-size:.9rem;color:#e3e9f3}
+.dots{position:absolute;right:18px;bottom:22px;display:flex;gap:8px}
+.dots button{width:10px;height:10px;padding:0;border-radius:50%;border:1.5px solid #fff;background:transparent;cursor:pointer}
+.dots button.on{background:var(--gold);border-color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.slide{transition:none}}
+.show{margin:0 auto;max-width:560px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.show img{width:100%;height:auto;display:block}
+.show figcaption{padding:12px 16px;font-size:.9rem;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -130,7 +144,7 @@ nav a.btn:hover{color:#fff}
 <div class="acts"><a class="btn dark" href="#services">Explore our services</a><a class="btn ghost" href="#quote">Request a quote</a></div>
 <div class="trust"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Quality checked on every job</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Clear delivery dates</span></div>
 </div>
-<div class="hv"><svg viewBox="0 0 400 400" role="img" aria-label="Illustration of a printer producing a colourful print"><defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#00bcd4"/><stop offset=".35" stop-color="#e91e8c"/><stop offset=".7" stop-color="#F2A900"/><stop offset="1" stop-color="#6a3de8"/></linearGradient><linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2738"/><stop offset="1" stop-color="#0b1422"/></linearGradient></defs><rect width="400" height="400" fill="url(#pb)"/><rect x="40" y="70" width="320" height="190" rx="14" fill="#2b3648" stroke="#44546e"/><rect x="60" y="90" width="230" height="110" rx="8" fill="#0f1826"/><rect x="70" y="138" width="210" height="14" rx="4" fill="#56647d"/><rect x="305" y="95" width="40" height="60" rx="6" fill="#1d6f8a"/><circle cx="325" cy="182" r="7" fill="#e5484d"/><rect x="50" y="222" width="300" height="12" rx="6" fill="#1a2332"/><rect x="85" y="234" width="230" height="130" rx="4" fill="url(#pg)"/><rect x="85" y="234" width="230" height="10" fill="#000" opacity=".25"/></svg></div></div>
+<div class="hv" role="region" aria-roledescription="carousel" aria-label="Our team"><div class="slide on"><img src="images/bkt.jpg" alt="Benkletus (BKT)"><div class="cap"><strong>Benkletus (BKT)</strong><span>Head of Business</span></div></div><div class="slide"><img src="images/israel.jpg" alt="Israel Sunday"><div class="cap"><strong>Israel Sunday</strong><span>Customer Relations Officer</span></div></div><div class="slide"><img src="images/dev.jpg" alt="Web and app developer"><div class="cap"><strong>Web and app developer</strong><span>Dynamic Printers team</span></div></div><div class="dots"><button type="button" aria-label="Show Benkletus (BKT)" class="on"></button><button type="button" aria-label="Show Israel Sunday"></button><button type="button" aria-label="Show Web and app developer"></button></div></div></div>
 </div>
 </div>
 
@@ -167,11 +181,8 @@ nav a.btn:hover{color:#fff}
 <section id="work">
 <div class="wrap">
 <h2>Portfolio</h2>
-<p class="lead">A look at our work, from shop signage to custom artwork posters.</p>
-<div class="feat"><figure><img src="images/signboard.jpg" alt="Dynamic Printers services signboard" loading="lazy"><figcaption>Services signboard design</figcaption></figure><figure><img src="images/poster.jpg" alt="Custom poster artwork" loading="lazy"><figcaption>Custom poster artwork</figcaption></figure></div>
-<div class="work">
-<div>Business cards</div><div>Flyers and posters</div><div>Banners and flex</div><div>T-shirt branding</div><div>Face cap branding</div><div>Calendars and jotters</div><div>Souvenirs</div><div>Graphic design</div>
-</div>
+<p class="lead">Our services and branded products at a glance.</p>
+<figure class="show"><img src="images/showcase.jpg" alt="Dynamic Printers promotional showcase listing our services, branded products and contact details" loading="lazy"><figcaption>Dynamic Printers services and branded products</figcaption></figure>
 </div>
 </section>
 
@@ -316,6 +327,12 @@ document.getElementById("tf").addEventListener("submit", function(e){
   e.preventDefault();
   document.getElementById("tout").textContent = "Reference " + document.getElementById("ref").value + ": online tracking isn’t live yet. Please message us on WhatsApp and we’ll update you.";
 });
+var hv=document.querySelector(".hv"),sl=hv.querySelectorAll(".slide"),dt=hv.querySelectorAll(".dots button"),cur=0,tm;
+function show(i){cur=(i+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle("on",k===cur)});dt.forEach(function(d,k){d.classList.toggle("on",k===cur)})}
+function play(){stop();if(!matchMedia("(prefers-reduced-motion:reduce)").matches)tm=setInterval(function(){show(cur+1)},4000)}
+function stop(){clearInterval(tm)}
+dt.forEach(function(d,k){d.addEventListener("click",function(){show(k);play()})});
+hv.addEventListener("mouseenter",stop);hv.addEventListener("mouseleave",play);play();
 </script>
 </body>
 </html>
