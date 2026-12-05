@@ -153,6 +153,19 @@ nav a.btn:hover{color:#fff}
 #pbody form{max-width:520px}
 .btn.sm{padding:7px 14px;font-size:.85rem}
 .perr{color:#c0392b;font-size:.9rem;min-height:1.2em}
+ nav a.stafflink{border:1.5px solid var(--line);border-radius:8px;padding:9px 16px;color:var(--ink);font-weight:600}
+nav a.stafflink:hover{border-color:var(--accent)}
+#auth{position:fixed;inset:0;z-index:60;background:rgba(8,13,24,.72);display:flex;align-items:flex-start;justify-content:center;padding:40px 16px;overflow:auto}
+#auth[hidden]{display:none}
+.amodal{background:var(--bg);color:var(--ink);border-radius:14px;width:100%;max-width:640px;padding:28px;position:relative}
+.aclose{position:absolute;top:12px;right:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;font:600 .85rem Inter,sans-serif;cursor:pointer}
+.atabs{display:flex;gap:8px;margin:18px 0}
+.atabs button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:10px;font:600 .92rem Inter,sans-serif;cursor:pointer}
+.atabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.amsg{font-size:.92rem;color:var(--mute);min-height:1.3em}
+.alink{background:none;border:0;color:var(--accent);font:600 .9rem Inter,sans-serif;cursor:pointer;padding:0;text-align:left}
+#abody h3{margin-top:24px}
+#abody form{display:grid;gap:14px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Dynamic Printers","description":"Printing, branding, graphic design, ICT support and online registration assistance.","telephone":"+2348103920069","email":"freeaitutorials@gmail.com","address":{"@type":"PostalAddress","streetAddress":"No 1 Boki Boys Road, Okundi","addressLocality":"Boki","addressRegion":"Cross River State","addressCountry":"NG"},"openingHours":"Mo-Su 07:00-18:30"}</script>
 </head>
@@ -163,7 +176,7 @@ nav a.btn:hover{color:#fff}
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav">
 <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#registration">Online registration</a><a href="#about">About</a><a href="#team">Team</a><a href="#track">Track order</a><a href="#contact">Contact</a>
-<a class="btn dark" href="#quote">Request a quote</a>
+<a href="#" data-auth class="stafflink">Staff login</a><a class="btn dark" href="#quote">Request a quote</a>
 </nav>
 </div>
 </header>
@@ -331,7 +344,7 @@ nav a.btn:hover{color:#fff}
 <footer>
 <div class="wrap">
 <div><strong style="color:#fff;font-family:Poppins,sans-serif">Dynamic Printers</strong><br>Printing • Branding • Graphics • ICT • Registration</div>
-<div><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#quote">Quote</a><a href="#contact">Contact</a></div>
+<div><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#quote">Quote</a><a href="#contact">Contact</a><a href="#" data-auth>Staff login</a></div>
 <div style="width:100%">© 2026 Dynamic Printers. All rights reserved.</div>
 </div>
 </footer>
@@ -390,5 +403,9 @@ tb.addEventListener("click",function(){window.scrollTo({top:0})});
 window.addEventListener("scroll",function(){tb.hidden=window.scrollY<700},{passive:true});
 })();
 </script>
+<div id="auth" hidden><div class="amodal" role="dialog" aria-modal="true" aria-label="Staff portal"><button type="button" class="aclose">Close</button><h2 style="font-size:1.5rem;margin:0">Staff portal</h2><div id="abody"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="portal.js"></script>
 </body>
 </html>
