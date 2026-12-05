@@ -7,9 +7,9 @@
 <meta name="description" content="Dynamic Printers offers typesetting, large-format printing, graphic design, branding, ICT support and online registration assistance.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap">
 <style>
-:root{--navy:#142B4A;--gold:#F2A900;--bg:#fff;--alt:#F3F5F8;--ink:#1b2430;--mute:#55627a;--line:#dfe4ec;--card:#fff;--hero-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1a2c;--alt:#122238;--ink:#e8edf5;--mute:#9fb0c8;--line:#26395a;--card:#162842}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1a2c;--alt:#122238;--ink:#e8edf5;--mute:#9fb0c8;--line:#26395a;--card:#162842}
+:root{--navy:#0F172A;--gold:#1AA3DC;--bg:#fff;--alt:#F8FAFC;--ink:#0F172A;--mute:#64748B;--line:#E2E8F0;--card:#fff;--hero-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1220;--alt:#101a2e;--ink:#e8edf5;--mute:#9fb0c8;--line:#22304d;--card:#142038}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1220;--alt:#101a2e;--ink:#e8edf5;--mute:#9fb0c8;--line:#22304d;--card:#142038}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
@@ -27,7 +27,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 nav{display:flex;gap:22px;align-items:center}
 nav a{text-decoration:none;font-size:.92rem;color:#dbe4f2}
 nav a:hover{color:var(--gold)}
-.btn{display:inline-block;border:0;cursor:pointer;font:600 .95rem Inter,sans-serif;padding:12px 22px;border-radius:8px;text-decoration:none;background:var(--gold);color:#142B4A}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 .95rem Inter,sans-serif;padding:12px 22px;border-radius:8px;text-decoration:none;background:var(--gold);color:#0F172A}
 .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
 .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #menu{display:none;background:none;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:6px 12px;font:600 .9rem Inter}
@@ -75,9 +75,9 @@ nav.open{display:flex}
 section{padding:52px 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-:root{--accent:#B57A00}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#F2A900}}
-:root[data-theme="dark"]{--accent:#F2A900}
+:root{--accent:#0B7FB8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#38BDF8}}
+:root[data-theme="dark"]{--accent:#38BDF8}
 .ac{color:var(--accent)}
 header{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
 .logo{color:var(--ink);display:flex;align-items:center;gap:8px}
@@ -119,6 +119,26 @@ nav a.btn:hover{color:#fff}
 .show{margin:0 auto;max-width:560px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .show img{width:100%;height:auto;display:block}
 .show figcaption{padding:12px 16px;font-size:.9rem;color:var(--mute)}
+.hero{position:relative;background:#0F172A;color:#fff;padding:0;overflow:hidden;min-height:min(88vh,700px);display:flex;align-items:center}
+.slides{position:absolute;top:0;right:0;bottom:0;width:64%}
+.hshade{position:absolute;inset:0;background:linear-gradient(90deg,#0F172A 0%,#0F172A 34%,rgba(15,23,42,.8) 50%,rgba(15,23,42,.1) 78%,rgba(15,23,42,0) 100%),linear-gradient(0deg,rgba(15,23,42,.75),rgba(15,23,42,0) 30%)}
+.hcontent{position:relative;z-index:2;padding-top:80px;padding-bottom:96px}
+.htext{max-width:560px}
+.hero h1{color:#fff;font-size:clamp(2.2rem,4.6vw,3.5rem);max-width:15ch}
+.hero .ac{color:#38BDF8}
+.hero p{color:#cbd5e1}
+.hero .pill{color:#7dd3fc;background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.45)}
+.hero .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.hero .trust{color:#e2e8f0}
+.hero .trust svg{stroke:#38BDF8}
+.hmeta{position:absolute;right:max(20px,calc((100% - 1080px)/2));bottom:28px;z-index:2;text-align:right}
+.hcap{display:flex;flex-direction:column;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.hcap strong{font:600 1.15rem Poppins,sans-serif}
+.hcap span{font-size:.92rem;color:#dbe4f2}
+.hdots{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.hdots button{width:11px;height:11px;padding:0;border-radius:50%;border:1.5px solid #fff;background:transparent;cursor:pointer}
+.hdots button.on{background:var(--gold);border-color:var(--gold)}
+@media(max-width:760px){.hero{align-items:flex-end;min-height:720px}.slides{width:100%;bottom:auto;height:62%}.hshade{background:linear-gradient(180deg,rgba(15,23,42,.1) 0%,rgba(15,23,42,.55) 38%,#0F172A 62%)}.hcontent{padding:300px 20px 92px}.hmeta{left:20px;right:auto;text-align:left;bottom:22px}.hdots{justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -135,17 +155,16 @@ nav a.btn:hover{color:#fff}
 
 <main id="top">
 <div class="hero">
-
-<div class="wrap">
-<div class="hgrid"><div>
+<div class="slides" role="region" aria-roledescription="carousel" aria-label="Our team"><div class="slide on" data-n="Benkletus (BKT)" data-r="Head of Business"><img src="images/hero-bkt.jpg" alt="Benkletus (BKT)"></div><div class="slide" data-n="Israel Sunday" data-r="Customer Relations Officer"><img src="images/hero-israel.jpg" alt="Israel Sunday"></div><div class="slide" data-n="Web and app developer" data-r="Dynamic Printers team"><img src="images/hero-dev.jpg" alt="Web and app developer"></div></div>
+<div class="hshade"></div>
+<div class="wrap hcontent"><div class="htext">
 <span class="pill">Fast, reliable and affordable</span>
-<h1>Your trusted partner for printing, branding<br><span class="ac">and digital solutions.</span></h1>
+<h1>Your trusted partner for printing, branding <span class="ac">and digital solutions.</span></h1>
 <p>From business cards and banners to branded T-shirts, computer maintenance and online registration help, Dynamic Printers handles it in one place.</p>
-<div class="acts"><a class="btn dark" href="#services">Explore our services</a><a class="btn ghost" href="#quote">Request a quote</a></div>
+<div class="acts"><a class="btn" href="#services">Explore our services</a><a class="btn ghost" href="#quote">Request a quote</a></div>
 <div class="trust"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Quality checked on every job</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Clear delivery dates</span></div>
-</div>
-<div class="hv" role="region" aria-roledescription="carousel" aria-label="Our team"><div class="slide on"><img src="images/bkt.jpg" alt="Benkletus (BKT)"><div class="cap"><strong>Benkletus (BKT)</strong><span>Head of Business</span></div></div><div class="slide"><img src="images/israel.jpg" alt="Israel Sunday"><div class="cap"><strong>Israel Sunday</strong><span>Customer Relations Officer</span></div></div><div class="slide"><img src="images/dev.jpg" alt="Web and app developer"><div class="cap"><strong>Web and app developer</strong><span>Dynamic Printers team</span></div></div><div class="dots"><button type="button" aria-label="Show Benkletus (BKT)" class="on"></button><button type="button" aria-label="Show Israel Sunday"></button><button type="button" aria-label="Show Web and app developer"></button></div></div></div>
-</div>
+</div></div>
+<div class="hmeta"><div class="hcap"><strong id="cn">Benkletus (BKT)</strong><span id="cr">Head of Business</span></div><div class="hdots"><button type="button" aria-label="Show Benkletus (BKT)" class="on"></button><button type="button" aria-label="Show Israel Sunday"></button><button type="button" aria-label="Show Web and app developer"></button></div></div>
 </div>
 
 <section id="services">
@@ -327,12 +346,12 @@ document.getElementById("tf").addEventListener("submit", function(e){
   e.preventDefault();
   document.getElementById("tout").textContent = "Reference " + document.getElementById("ref").value + ": online tracking isn’t live yet. Please message us on WhatsApp and we’ll update you.";
 });
-var hv=document.querySelector(".hv"),sl=hv.querySelectorAll(".slide"),dt=hv.querySelectorAll(".dots button"),cur=0,tm;
-function show(i){cur=(i+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle("on",k===cur)});dt.forEach(function(d,k){d.classList.toggle("on",k===cur)})}
-function play(){stop();if(!matchMedia("(prefers-reduced-motion:reduce)").matches)tm=setInterval(function(){show(cur+1)},4000)}
+var hs=document.querySelectorAll(".hero .slide"),hd=document.querySelectorAll(".hdots button"),cn=document.getElementById("cn"),cr=document.getElementById("cr"),hero=document.querySelector(".hero"),cur=0,tm;
+function show(i){cur=(i+hs.length)%hs.length;hs.forEach(function(s,k){s.classList.toggle("on",k===cur)});hd.forEach(function(d,k){d.classList.toggle("on",k===cur)});cn.textContent=hs[cur].dataset.n;cr.textContent=hs[cur].dataset.r}
+function play(){stop();if(!matchMedia("(prefers-reduced-motion:reduce)").matches)tm=setInterval(function(){show(cur+1)},4500)}
 function stop(){clearInterval(tm)}
-dt.forEach(function(d,k){d.addEventListener("click",function(){show(k);play()})});
-hv.addEventListener("mouseenter",stop);hv.addEventListener("mouseleave",play);play();
+hd.forEach(function(d,k){d.addEventListener("click",function(){show(k);play()})});
+hero.addEventListener("mouseenter",stop);hero.addEventListener("mouseleave",play);play();
 </script>
 </body>
 </html>
