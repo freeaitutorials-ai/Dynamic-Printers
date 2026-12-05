@@ -139,7 +139,22 @@ nav a.btn:hover{color:#fff}
 .hdots button{width:11px;height:11px;padding:0;border-radius:50%;border:1.5px solid #fff;background:transparent;cursor:pointer}
 .hdots button.on{background:var(--gold);border-color:var(--gold)}
 @media(max-width:760px){.hero{align-items:flex-end;min-height:720px}.slides{width:100%;bottom:auto;height:62%}.hshade{background:linear-gradient(180deg,rgba(15,23,42,.1) 0%,rgba(15,23,42,.55) 38%,#0F172A 62%)}.hcontent{padding:300px 20px 92px}.hmeta{left:20px;right:auto;text-align:left;bottom:22px}.hdots{justify-content:flex-start}}
+ .more{display:inline-block;margin-top:12px;font-weight:600;font-size:.9rem;color:var(--accent);text-decoration:none}
+.more:hover{text-decoration:underline}
+#totop{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font:600 .85rem Inter,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,13,24,.92);display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+#lb[hidden],#totop[hidden]{display:none}
+#lb img{max-width:100%;max-height:100%;border-radius:8px}
+.show img{cursor:zoom-in}
+.prow{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line)}
+.prow small{color:var(--mute);display:block}
+.badge{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);background:color-mix(in srgb,var(--gold) 14%,var(--bg));border-radius:999px;padding:3px 12px}
+#pbody h3{margin-top:26px}
+#pbody form{max-width:520px}
+.btn.sm{padding:7px 14px;font-size:.85rem}
+.perr{color:#c0392b;font-size:.9rem;min-height:1.2em}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Dynamic Printers","description":"Printing, branding, graphic design, ICT support and online registration assistance.","telephone":"+2348103920069","email":"freeaitutorials@gmail.com","address":{"@type":"PostalAddress","streetAddress":"No 1 Boki Boys Road, Okundi","addressLocality":"Boki","addressRegion":"Cross River State","addressCountry":"NG"},"openingHours":"Mo-Su 07:00-18:30"}</script>
 </head>
 <body>
 <header>
@@ -310,6 +325,7 @@ nav a.btn:hover{color:#fff}
 </div>
 </div>
 </section>
+
 </main>
 
 <footer>
@@ -321,6 +337,8 @@ nav a.btn:hover{color:#fff}
 </footer>
 
 <a class="wa" id="wa" href="#quote">WhatsApp us</a>
+<button type="button" id="totop" aria-label="Back to top" hidden>Top</button>
+<div id="lb" hidden><img alt=""></div>
 
 <script>
 // Set your WhatsApp number in international format, digits only (e.g. 2348012345678)
@@ -352,6 +370,25 @@ function play(){stop();if(!matchMedia("(prefers-reduced-motion:reduce)").matches
 function stop(){clearInterval(tm)}
 hd.forEach(function(d,k){d.addEventListener("click",function(){show(k);play()})});
 hero.addEventListener("mouseenter",stop);hero.addEventListener("mouseleave",play);play();
+</script>
+
+<script>
+(function(){
+var sv=document.querySelectorAll("#services .card"),q=document.getElementById("qf");
+sv.forEach(function(c){
+  var n=c.querySelector("h3").textContent,a=document.createElement("a");
+  a.className="more";a.href="#quote";a.textContent="Request a quote";
+  a.addEventListener("click",function(){var s=q.service;for(var i=0;i<s.options.length;i++){if(s.options[i].text.indexOf(n)===0){s.selectedIndex=i}}});
+  c.appendChild(a);
+});
+var lb=document.getElementById("lb"),im=document.querySelector(".show img");
+if(im){im.addEventListener("click",function(){lb.firstElementChild.src=im.src;lb.hidden=false})}
+lb.addEventListener("click",function(){lb.hidden=true});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.hidden=true});
+var tb=document.getElementById("totop");
+tb.addEventListener("click",function(){window.scrollTo({top:0})});
+window.addEventListener("scroll",function(){tb.hidden=window.scrollY<700},{passive:true});
+})();
 </script>
 </body>
 </html>
